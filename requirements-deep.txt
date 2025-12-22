@@ -1,0 +1,7 @@
+torch
+torchvision
+torchaudio
+braindecode
+skorch
+mne
+

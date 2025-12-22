@@ -8,6 +8,7 @@ scipy
 scikit-learn
 ipykernel
 tensorflow
+filelock
 pygame
 umap-learn
 pyriemann
