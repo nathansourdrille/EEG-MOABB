@@ -1,6 +1,6 @@
-# PAO EEG
+# EEG
 
-Ce PAO s'articule autour de données EEG et traite du paradigme main gauche vs main droite de MotorImagery.
+Cette partie de projet s'articule autour de données EEG et traite du paradigme main gauche vs main droite de MotorImagery.
 
 ## Auteurs
 - Emmanuel Charrier
